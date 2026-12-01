@@ -15,7 +15,6 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.test.context.SpringBootTest.WebEnvironment;
-import org.springframework.boot.resttestclient.TestRestTemplate;
 import org.springframework.boot.test.web.server.LocalServerPort;
 
 @SpringBootTest(webEnvironment = WebEnvironment.RANDOM_PORT)
@@ -26,9 +25,6 @@ public class DesignTacoControllerBrowserTest {
   
   @LocalServerPort
   private int port;
-  
-  @Autowired
-  TestRestTemplate rest;
   
   @BeforeAll
   public static void openBrowser() {

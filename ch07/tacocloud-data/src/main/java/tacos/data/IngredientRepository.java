@@ -5,7 +5,7 @@ import org.springframework.web.bind.annotation.CrossOrigin;
 
 import tacos.Ingredient;
 
-@CrossOrigin(origins="http://tacocloud:8080")
+@CrossOrigin(origins="http://tacocloud:8081")
 public interface IngredientRepository
          extends CrudRepository<Ingredient, String> {
 

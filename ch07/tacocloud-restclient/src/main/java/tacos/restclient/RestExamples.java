@@ -101,7 +101,7 @@ public class RestExamples {
   @Bean
   public Traverson traverson() {
     return new Traverson(
-        URI.create("http://localhost:8080/api"), MediaTypes.HAL_JSON);
+        URI.create("http://localhost:8081/api"), MediaTypes.HAL_JSON);
   }
 
   @Bean

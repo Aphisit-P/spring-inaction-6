@@ -32,14 +32,14 @@ public class TacoCloudClient {
 
   public Ingredient getIngredientById(String ingredientId) {
     return restClient.get()
-        .uri("http://localhost:8080/ingredients/{id}", ingredientId)
+        .uri("http://localhost:8081/ingredients/{id}", ingredientId)
         .retrieve()
         .body(Ingredient.class);
   }
 
   public List<Ingredient> getAllIngredients() {
     return restClient.get()
-        .uri("http://localhost:8080/ingredients")
+        .uri("http://localhost:8081/ingredients")
         .retrieve()
         .body(new ParameterizedTypeReference<>() {});
   }
@@ -50,7 +50,7 @@ public class TacoCloudClient {
 
   public void updateIngredient(Ingredient ingredient) {
     restClient.put()
-        .uri("http://localhost:8080/ingredients/{id}", ingredient.getId())
+        .uri("http://localhost:8081/ingredients/{id}", ingredient.getId())
         .contentType(MediaType.APPLICATION_JSON)
         .body(ingredient)
         .retrieve()
@@ -63,7 +63,7 @@ public class TacoCloudClient {
 
   public Ingredient createIngredient(Ingredient ingredient) {
     return restClient.post()
-        .uri("http://localhost:8080/ingredients")
+        .uri("http://localhost:8081/ingredients")
         .contentType(MediaType.APPLICATION_JSON)
         .body(ingredient)
         .retrieve()
@@ -76,7 +76,7 @@ public class TacoCloudClient {
 
   public void deleteIngredient(Ingredient ingredient) {
     restClient.delete()
-        .uri("http://localhost:8080/ingredients/{id}", ingredient.getId())
+        .uri("http://localhost:8081/ingredients/{id}", ingredient.getId())
         .retrieve()
         .toBodilessEntity();
   }

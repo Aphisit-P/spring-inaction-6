@@ -20,7 +20,7 @@ import tacos.data.OrderRepository;
 @RestController
 @RequestMapping(path="/api/orders",
                 produces="application/json")
-@CrossOrigin(origins="http://tacocloud:8080")
+@CrossOrigin(origins="http://tacocloud:8081")
 public class OrderApiController {
 
   private OrderRepository repo;
